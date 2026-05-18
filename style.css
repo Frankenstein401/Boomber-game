@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100vw;
+
+    gap: 2rem;
+}
+
+.game-over {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background: yellow;
+}
+
+.hidden {
+    display: none;
+}
+
+.game-canvas {
+    background-color: aquamarine;
+}
+
+.score-panel .score {
+    display: flex;
+    flex-direction: column;
+}
